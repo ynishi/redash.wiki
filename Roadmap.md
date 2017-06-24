@@ -1,7 +1,5 @@
-# Roadmap
+# Goal
 
-## Goal
+# State
 
-## State
-
-## Next Action
+# Next Action
