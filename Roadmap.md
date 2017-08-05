@@ -1,5 +1,0 @@
-## Goal
-
-## State
-
-## Next Action
